@@ -1,0 +1,27 @@
+# Maven build output
+target/
+
+# NetBeans local files (may contain credentials)
+nbproject/private/
+nbactions.xml
+
+# Eclipse local files
+.eclipse/
+.project
+.classpath
+.settings/
+
+# Other IDEs and operating system files
+.idea/
+*.iml
+.vscode/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log
+
+# Local secrets: never commit
+.env
+*.local.properties
+!.env.example
